@@ -36,6 +36,7 @@ Returns the highest value between afA & afB
 
 # [_SMF_ArrayUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_ArrayUtils.psc)
 QoL function to manipulate diverse kind of array
+Add `import _SMF_ArrayUtils` at the start of you script (after properties)
 
 `ArrayAddForm(Form[] akMyArray, Form akMyForm)`
 Adds a form to the first available element in the array.
