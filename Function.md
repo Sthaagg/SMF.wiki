@@ -1,0 +1,70 @@
+
+
+# [_SMF_Utils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_Utils.psc)
+This script regroup base function needed by other scripts and some QoL functions that i use.
+Add `import _SMF_Utils` at the start of you script (after properties)
+
+`Closemenu()`
+Convenient function, Close menu properly by disabling / enabling payer control quickly
+
+`ClosemenuAlt(string menu)`
+alternate way to close menu like crafting or training
+
+`GetPlayerDialogueTarget()`
+Detect which actor is currently talking to the player. Return Actor Ref
+
+`ActorIsNearPlayer(Actor akActor)`
+Detect if actor is in same cell as the playern and distance is inferior to 512 units, Return true
+
+GetActorPosition(Actor akSource)
+Returns an array which contains actor coordinates 0 = X, 1 = Y and 2 = Z
+
+`GetOffsets(Actor akSource, Float afDistance = 100.0, float afOffset = 0.0)`
+Returns an array which contains objectif distance 0 = Y Distance, 1 = X distance
+
+`IsSitting(Actor akActor)`
+Test if game considers that actor is sitting then check if he uses an appropriate furniture as game make no difference between leaning against a pole or sitting, Return True
+
+`ListObjectRefInCell`(Int aiFormtype, ObjectReference akObject = None, Cell acCell = none)
+return an array from a cell, Uses akObject's parent cell or acCell if a cell is specified and akObject is empty
+
+`Min(Float afA, float afB)`
+Returns the lowest value between afA & afB
+
+`Max(Float afA, float afB)`
+Returns the highest value between afA & afB
+
+# [_SMF_ArrayUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_ArrayUtils.psc)
+QoL function to manipulate diverse kind of array
+
+`ArrayAddForm(Form[] akMyArray, Form akMyForm)`
+Adds a form to the first available element in the array.
+
+`ArrayRemoveForm(Form[] akMyArray, Form akMyForm, bool abSort = false)`
+Removes a form from the array, if found. Sorts the array using ArraySortForm() if abSort is true.
+
+`ArraySortForm(Form[] akMyArray, int akI = 0)`
+Removes blank elements by shifting all elements down.
+
+`ArrayClearForm(Form[] akMyArray)`
+Deletes the contents of this array.
+
+`ArrayTotalCountForm(Form[] akMyArray)`
+Counts the number of indices in this array that do not have a "none" type.
+
+`ArrayHasForm(Form[] akMyArray, Form akMyForm)`
+Attempts to find the given form in the given array, and returns the index of the form if found.
+
+`ArrayCountForm(Form[] akMyArray, Form akMyForm)`
+Attempts to count the number of times the given form appears in this array.
+
+Same function exist for each kind of data you want to store in your array (you can't store multiple type in one array), check script for more details
+Type list:
+* Form
+* Int
+* Float
+* Keyword
+* Actor
+* ObjectReference
+
+
