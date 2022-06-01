@@ -32,7 +32,7 @@ Returns an array which contains objectif distance 0 = Y Distance, 1 = X distance
 
 Test if game considers that actor is sitting then check if he uses an appropriate furniture as game make no difference between leaning against a pole or sitting, Return True
 
-`ListObjectRefInCell`(Int aiFormtype, ObjectReference akObject = None, Cell acCell = none)
+`ListObjectRefInCell(Int aiFormtype, ObjectReference akObject = None, Cell acCell = none)`
 
 return an array from a cell, Uses akObject's parent cell or acCell if a cell is specified and akObject is empty
 
