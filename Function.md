@@ -4,8 +4,7 @@
 _This script regroup base function needed by other scripts and some QoL functions that i use._
 _Add `import _SMF_Utils` at the start of you script (after properties)_
 
-`Closemenu()`
-
+*`Closemenu()`
 Convenient function, Close menu properly by disabling / enabling payer control quickly
 
 `ClosemenuAlt(string menu)`
