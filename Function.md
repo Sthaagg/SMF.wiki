@@ -76,7 +76,8 @@ Attempts to find the given form in the given array, and returns the index of the
 
 Attempts to count the number of times the given form appears in this array.
 
-Same function exist for each kind of data you want to store in your array (you can't store multiple type in one array), check script for more details
+Same functions exist for each kind of data you want to store in your array (you can't store multiple type in one array), check script for more details, all are build on same template.
+
 Type list:
 * Form
 * Int
@@ -85,4 +86,22 @@ Type list:
 * Actor
 * ObjectReference
 
+# [_SMF_EquipUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_EquipUtils.psc)
+_Optimized Dress / Undress player script, based on Outfit Switcher by White Shadow and Updated Outfit Switcher by Spanksh._
+_Dress UnDress NPC Script_
+
+_To use this script you need to use an array, a form and a bool properties_
+_Ex:_
+_Form[] Property _SMF_EquipList Auto Hidden; (store player outfit)_
+_Form[] Property _SMF_EquipListL Auto Hidden; Store Left hand item_
+_bool property _SMF_UnequipGearAlreadyExecuted = False Auto Hidden; Script status_
+_You must initialise array with this number :_
+       _SMF._SMF_EquipList = new Form[32] ;It is the equip slot number avialable_
+       _SMF._SMF_EquipListL = new Form[1] ;Left hand will need only one slot._
+_Use this function like this : _
+__SMF_UnequipGearAlreadyExecuted = DressUndressPlayer(_SMF_EquipList, _SMF_EquipListL, _SMF_UnequipGearAlreadyExecuted)_
+_First time the function is called it will undress the player, and switch the bool to true_
+_Second time it will dress the player and switch the bool to false._
+_Danwguard and DragonBorn amnos are added by script to ensure compatibility with mod that requires to disable it (like enderal)_
+_The amnolist use a hardcoded array to share it with other mods wich uses this script to avoid useless multiple detection and ressource sake._
 
