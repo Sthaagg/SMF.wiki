@@ -1,8 +1,8 @@
 
 
 # [_SMF_Utils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_Utils.psc)
-This script regroup base function needed by other scripts and some QoL functions that i use.
-Add `import _SMF_Utils` at the start of you script (after properties)
+_This script regroup base function needed by other scripts and some QoL functions that i use._
+_Add `import _SMF_Utils` at the start of you script (after properties)_
 
 `Closemenu()`
 Convenient function, Close menu properly by disabling / enabling payer control quickly
@@ -35,8 +35,8 @@ Returns the lowest value between afA & afB
 Returns the highest value between afA & afB
 
 # [_SMF_ArrayUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_ArrayUtils.psc)
-QoL function to manipulate diverse kind of array
-Add `import _SMF_ArrayUtils` at the start of you script (after properties)
+_QoL function to manipulate diverse kind of array_
+_Add `import _SMF_ArrayUtils` at the start of you script (after properties)_
 
 `ArrayAddForm(Form[] akMyArray, Form akMyForm)`
 Adds a form to the first available element in the array.
