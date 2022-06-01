@@ -4,7 +4,8 @@
 _This script regroup base function needed by other scripts and some QoL functions that i use._
 _Add `import _SMF_Utils` at the start of you script (after properties)_
 
-*`Closemenu()`
+`Closemenu()`
+
 Convenient function, Close menu properly by disabling / enabling payer control quickly
 
 `ClosemenuAlt(string menu)`
@@ -48,24 +49,31 @@ _QoL function to manipulate diverse kind of array_
 _Add `import _SMF_ArrayUtils` at the start of you script (after properties)_
 
 `ArrayAddForm(Form[] akMyArray, Form akMyForm)`
+
 Adds a form to the first available element in the array.
 
 `ArrayRemoveForm(Form[] akMyArray, Form akMyForm, bool abSort = false)`
+
 Removes a form from the array, if found. Sorts the array using ArraySortForm() if abSort is true.
 
 `ArraySortForm(Form[] akMyArray, int akI = 0)`
+
 Removes blank elements by shifting all elements down.
 
 `ArrayClearForm(Form[] akMyArray)`
+
 Deletes the contents of this array.
 
 `ArrayTotalCountForm(Form[] akMyArray)`
+
 Counts the number of indices in this array that do not have a "none" type.
 
 `ArrayHasForm(Form[] akMyArray, Form akMyForm)`
+
 Attempts to find the given form in the given array, and returns the index of the form if found.
 
 `ArrayCountForm(Form[] akMyArray, Form akMyForm)`
+
 Attempts to count the number of times the given form appears in this array.
 
 Same function exist for each kind of data you want to store in your array (you can't store multiple type in one array), check script for more details
