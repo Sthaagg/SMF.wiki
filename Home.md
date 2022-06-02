@@ -11,7 +11,7 @@ Shelter detection: I get the result from campfire / frosfall instead of mine to 
 
 # How to use it
 
-## users:
+## Users
 Install it like a classic mod, put higher that my other mod in your load order.  
 The plugin contains only custom stuff, it can't conflict with anything.  
 It will execute its work once at first start to populate array to serve data to other mod.  
@@ -19,7 +19,7 @@ Only the teammate detection quest will run in the background as it needs to add 
 Other stuff will only execute when called by other mod.
 A MCM menu will permit you to restart the mod or handle common settings **(Not yet)**
 
-## mod author:
+## Mod author
 To use my functions you only need to import the corresponding script to yours, no need to create hard dependency to my mod plugin.
 I think it's wiser not to include SMF resources so that your users will always using the latest version of my scripts and can benefit from the latest optimizations or bug fixes I could put in place.
 
