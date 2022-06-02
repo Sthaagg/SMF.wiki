@@ -213,6 +213,12 @@ QoL script to disable physics properly Extended version place object to its orig
 Attach script to object to use it
 
 
+# [_SMF_WaterUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_WaterUtils.psc)
 
+* `IsCloseToWaterfall(Actor akActor)`  
+Detect if actor is next a Waterfall (detection is not very accurate due to game limitation)
+
+* `IsInWater(Actor akActor)`  
+Detect if actor stand in the water (but he is not underwater)
 
 
