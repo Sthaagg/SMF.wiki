@@ -90,6 +90,8 @@ Type list:
 _Optimized Dress / Undress player script, based on Outfit Switcher by White Shadow and Updated Outfit Switcher by Spanksh._
 _Dress UnDress NPC Script_
 
+`DressUndressPlayer(Form[] akListEquip,form[] akListL, bool abUnequiped)`
+
 _To use this script you need to use an array, a form and a bool properties_
 _Ex:_
 _Form[] Property _SMF_EquipList Auto Hidden; (store player outfit)_
