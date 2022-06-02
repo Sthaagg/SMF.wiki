@@ -95,13 +95,21 @@ _Ex:_
 _Form[] Property _SMF_EquipList Auto Hidden; (store player outfit)_
 _Form[] Property _SMF_EquipListL Auto Hidden; Store Left hand item_
 _bool property _SMF_UnequipGearAlreadyExecuted = False Auto Hidden; Script status_
-_You must initialise array with this number :_
+_You must initialise array with these numbers :_
        _SMF._SMF_EquipList = new Form[32] ;It is the equip slot number avialable_
        _SMF._SMF_EquipListL = new Form[1] ;Left hand will need only one slot._
-_Use this function like this : _
+_Use function like this : _
 __SMF_UnequipGearAlreadyExecuted = DressUndressPlayer(_SMF_EquipList, _SMF_EquipListL, _SMF_UnequipGearAlreadyExecuted)_
 _First time the function is called it will undress the player, and switch the bool to true_
 _Second time it will dress the player and switch the bool to false._
 _Danwguard and DragonBorn amnos are added by script to ensure compatibility with mod that requires to disable it (like enderal)_
 _The amnolist use a hardcoded array to share it with other mods wich uses this script to avoid useless multiple detection and ressource sake._
 
+See script for more detail.
+
+# [_SMF_LocationUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_LocationUtils.psc)
+QoL function to detect player location or weather condition. 
+To spare ressource, it pick campfire / frostfall result if they are isntalled instead of doing detection by itself.
+
+`IsunderShelter()`
+Detect if player is under a shelter, return true or false
