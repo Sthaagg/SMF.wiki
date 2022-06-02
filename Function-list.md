@@ -139,3 +139,12 @@ Test weather condition:
 * `IsRaining()`
 * `IsSnowing()`
 
+# [_SMF_TeamUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_TeamUtils.psc)
+_SMF_AutoDetectTeam quest must be started if you want to use AutoDetectTeam() function  
+Useful function for mod which manage follower and teammate, it is what I use in Better Facelight or Keep It Clean  
+This function get the alias from dedicated quest and store them in an Array, this one is hardcoded so it can be shared by any mod which use this feature, due to how follower/temamate are detected it will be a waste of ressource to use different array.
+
+
+To be able to add NPC manually or tobuild a ignore list, you must create two array  
+`Form[] Property _YourMod_ActorArray Auto Hidden; Empty, Store manual added`  
+`Form[] Property _YourMod_ExlusionList Auto Hidden; Empty, Store NPCs which must be ignored`  
