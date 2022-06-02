@@ -95,7 +95,7 @@ See script for more detail.
 # [_SMF_LocationUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_LocationUtils.psc)
 _QoL function to detect player location or weather condition._  
 _To spare ressource, it pick campfire / frostfall result if they are isntalled instead of doing detection by itself._  
-_Add `import _SMF_LocationUtils.psc`  
+_Add `import _SMF_LocationUtils`  
 
 * `IsunderShelter()`  
 Detect if player is under a shelter, return true or false
@@ -140,11 +140,79 @@ Test weather condition:
 * `IsSnowing()`
 
 # [_SMF_TeamUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_TeamUtils.psc)
-_SMF_AutoDetectTeam quest must be started if you want to use AutoDetectTeam() function  
-Useful function for mod which manage follower and teammate, it is what I use in Better Facelight or Keep It Clean  
-This function get the alias from dedicated quest and store them in an Array, this one is hardcoded so it can be shared by any mod which use this feature, due to how follower/temamate are detected it will be a waste of ressource to use different array.
+_Add `import _SMF_TeamUtils` 
 
-
-To be able to add NPC manually or tobuild a ignore list, you must create two array  
+To be able to add NPC manually or to build a ignore list, you must create two array:  
 `Form[] Property _YourMod_ActorArray Auto Hidden; Empty, Store manual added`  
 `Form[] Property _YourMod_ExlusionList Auto Hidden; Empty, Store NPCs which must be ignored`  
+
+* `AutoDetectTeam(form[] akExlusionList)`  
+Useful function for mod which manage follower and teammate, it is what I use in Better Facelight or Keep It Clean  
+This function get the alias from dedicated quest and store them in an Array, this one is hardcoded so it can be shared by any mod which use this feature, due to how follower/temamate are detected it will be a waste of ressource to use different array.  
+**_SMF_AutoDetectTeam quest must be started if you want to use AutoDetectTeam() function  **
+
+* `AddActortoTeamList(Actor akTeammate, Form[] akActorArray, Form[] akExlusionList, Int aiMode = 1)`  
+by default use Mode 2  
+Mode 1 (default) use to add non-supported follower to your array  
+Mode 2 add NPC to an exclusion list  
+Array used by mode 2 & 3 are configurable as user can wish to add or remove some followers depending of mod purposes.  
+
+* `ResetTeammateList(Form[] akClearedArray = none, Int aiMode = 2)`  
+Convenient function to reset follower/teammate  
+Mode 1 Reset hardcoded auto-filled teammate list  
+Mode 2 reset the custom one filled by user in the function (akClearedArray).
+
+# [_SMF_TimeUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_TimeUtils.psc)
+_Add `import _SMF_TimeUtils` 
+Set of QoL function to manipulate time
+
+* `PassTime(float afTimePassed) ` 
+Make time advance
+
+* `GetTimeStamp(int aiUnit)`  
+If aiUnit 1 Result is returned in Hour, 2 in Day  
+Result is returned as a float so it needs to be called in a variable  
+
+* `CalculTimePassed(Float afPreviousTime, int aiUnit)`  
+Mode 1 Result is returned in Hour, 2 in Day  
+**You must use same unit as the one used with GameTimeStamp() or from the variable you use  **
+Result is returned as a float so it needs to be called in a variable 
+
+* `CountTotalDaysSpent()`  
+Returns the number of fully passed ingame days since game start
+Result is returned as a Int so it needs to be called in a variable
+
+* `CountTotalhourSpent()`
+Returns the number of fully passed hour ingame  
+Result is returned as a Int so it needs to be called in a variable
+
+* `GetCurrentGameTimeInHour()`  
+Returns the number of passed hour ingame  
+Result is returned as a float so it needs to be called in a variable
+
+* `GetCurrentDayHour()`  
+Returns what hour it is. (like 12)  
+Result is returned as a Int so it needs to be called in a variable
+
+* GetDayOfWeek()  
+returns the current ingame day of the week as int.  
+Check script for complete instruction
+
+* `GetCurrentMoonphase()`  
+Returns an integer representing the current phase of the moons Masser and Secunda based on "SkyrimClimate".  
+Check script for complete instruction
+
+* `GetCurrentMoonSync()`  
+returns an integer that resembles where we are in the 5 day cycle of the Snychronisation between the moons.  
+Check script for complete instruction
+
+
+
+# [_SMF_TrueDisableHavok.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_TrueDisableHavok.psc) & [_SMF_TrueDisableHavokEx.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_TrueDisableHavokEx.psc)
+QoL script to disable physics properly Extended version place object to its original location  
+Attach script to object to use it
+
+
+
+
+
