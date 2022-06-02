@@ -112,7 +112,50 @@ See script for more detail.
 # [_SMF_LocationUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_LocationUtils.psc)
 _QoL function to detect player location or weather condition. _
 _To spare ressource, it pick campfire / frostfall result if they are isntalled instead of doing detection by itself._
+_Add `import _SMF_LocationUtils.psc`
 
 `IsunderShelter()`
+
 Detect if player is under a shelter, return true or false
+
+IsunderTent()
+
+Detect if player is under a campfire tent, return true or false
+
+
+All location test compare location keyword with keyword array (faster than form) build at SMF initialisation
+`GetPlayerlocationType()`
+
+Return a int who matches location category (check script for value)
+
+All following functions are used to categorize player location to fit my needs for different mod, name are easy to understand.
+All return true / false
+
+Check _SMF_API.psc to understand better how location are classified.
+
+General category:
+`IsInDangerousPlace()`
+`IsinSafePlace()`
+`IsInUnhealthyArea()`
+`IsInHealthyArea()`
+
+
+Detailed category:
+IsInSupernaturalAndultraUnhealthyPlace()
+IsInAbandonnedAndVeryUnhealthyPlace()
+IsInCampAndHighUnhealthyPlace()
+IsInCampAndAverageUnhealthyPlace()
+IsInDwemerAndLowUnhealthyPlace()
+IsInCaveAndLowUnhealthyPlace()
+IsInLowPopulatedAndLowHealthyPlace()
+IsInPopulatedSafeAndAverageHealthyPlace()
+IsInSupernaturalAndHighHealthyPlace()
+IsInPopulatedAndHighHealthyPlace()
+IsInSafeAndUltraHealthyPlace()
+
+Test weather condition:
+IsPleasant()
+IsCloudy()
+IsRaining()
+IsSnowing()
 
