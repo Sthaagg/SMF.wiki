@@ -141,21 +141,21 @@ General category:
 
 
 Detailed category:
-* IsInSupernaturalAndultraUnhealthyPlace()
-* IsInAbandonnedAndVeryUnhealthyPlace()
-* IsInCampAndHighUnhealthyPlace()
-* IsInCampAndAverageUnhealthyPlace()
-* IsInDwemerAndLowUnhealthyPlace()
-* IsInCaveAndLowUnhealthyPlace()
-* IsInLowPopulatedAndLowHealthyPlace()
-* IsInPopulatedSafeAndAverageHealthyPlace()
-* IsInSupernaturalAndHighHealthyPlace()
-* IsInPopulatedAndHighHealthyPlace()
-* IsInSafeAndUltraHealthyPlace()
+* `IsInSupernaturalAndultraUnhealthyPlace()`
+* `IsInAbandonnedAndVeryUnhealthyPlace()`
+* `IsInCampAndHighUnhealthyPlace()`
+* `IsInCampAndAverageUnhealthyPlace()`
+* `IsInDwemerAndLowUnhealthyPlace()`
+* `IsInCaveAndLowUnhealthyPlace()`
+* `IsInLowPopulatedAndLowHealthyPlace()`
+* `IsInPopulatedSafeAndAverageHealthyPlace()`
+* `IsInSupernaturalAndHighHealthyPlace()`
+* `IsInPopulatedAndHighHealthyPlace()`
+* `IsInSafeAndUltraHealthyPlace()`
 
 Test weather condition:
-* IsPleasant()
-* IsCloudy()
-* IsRaining()
-* IsSnowing()
+* `IsPleasant()`
+* `IsCloudy()`
+* `IsRaining()`
+* `IsSnowing()`
 
