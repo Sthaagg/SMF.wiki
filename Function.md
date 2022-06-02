@@ -110,8 +110,9 @@ _The amnolist use a hardcoded array to share it with other mods wich uses this s
 See script for more detail.
 
 # [_SMF_LocationUtils.psc](https://github.com/Sthaagg/SMF/blob/master/Source/Scripts/_SMF_LocationUtils.psc)
-QoL function to detect player location or weather condition. 
-To spare ressource, it pick campfire / frostfall result if they are isntalled instead of doing detection by itself.
+_QoL function to detect player location or weather condition. _
+_To spare ressource, it pick campfire / frostfall result if they are isntalled instead of doing detection by itself._
 
 `IsunderShelter()`
 Detect if player is under a shelter, return true or false
+
