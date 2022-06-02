@@ -134,28 +134,28 @@ All return true / false
 Check _SMF_API.psc to understand better how location are classified.
 
 General category:
-`IsInDangerousPlace()`
-`IsinSafePlace()`
-`IsInUnhealthyArea()`
-`IsInHealthyArea()`
+* `IsInDangerousPlace()`
+* `IsinSafePlace()`
+* `IsInUnhealthyArea()`
+* `IsInHealthyArea()`
 
 
 Detailed category:
-IsInSupernaturalAndultraUnhealthyPlace()
-IsInAbandonnedAndVeryUnhealthyPlace()
-IsInCampAndHighUnhealthyPlace()
-IsInCampAndAverageUnhealthyPlace()
-IsInDwemerAndLowUnhealthyPlace()
-IsInCaveAndLowUnhealthyPlace()
-IsInLowPopulatedAndLowHealthyPlace()
-IsInPopulatedSafeAndAverageHealthyPlace()
-IsInSupernaturalAndHighHealthyPlace()
-IsInPopulatedAndHighHealthyPlace()
-IsInSafeAndUltraHealthyPlace()
+* IsInSupernaturalAndultraUnhealthyPlace()
+* IsInAbandonnedAndVeryUnhealthyPlace()
+* IsInCampAndHighUnhealthyPlace()
+* IsInCampAndAverageUnhealthyPlace()
+* IsInDwemerAndLowUnhealthyPlace()
+* IsInCaveAndLowUnhealthyPlace()
+* IsInLowPopulatedAndLowHealthyPlace()
+* IsInPopulatedSafeAndAverageHealthyPlace()
+* IsInSupernaturalAndHighHealthyPlace()
+* IsInPopulatedAndHighHealthyPlace()
+* IsInSafeAndUltraHealthyPlace()
 
 Test weather condition:
-IsPleasant()
-IsCloudy()
-IsRaining()
-IsSnowing()
+* IsPleasant()
+* IsCloudy()
+* IsRaining()
+* IsSnowing()
 
