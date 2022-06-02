@@ -5,41 +5,42 @@ _This script regroup base function needed by other scripts and some QoL function
 _Add `import _SMF_Utils` at the start of you script (after properties)_
 
 * `Closemenu()`
+
 Convenient function, Close menu properly by disabling / enabling payer control quickly
 
-`ClosemenuAlt(string menu)`
+* `ClosemenuAlt(string menu)`
 
 alternate way to close menu like crafting or training
 
-`GetPlayerDialogueTarget()`
+* `GetPlayerDialogueTarget()`
 
 Detect which actor is currently talking to the player. Return Actor Ref
 
-`ActorIsNearPlayer(Actor akActor)`
+* `ActorIsNearPlayer(Actor akActor)`
 
 Detect if actor is in same cell as the playern and distance is inferior to 512 units, Return true
 
-`GetActorPosition(Actor akSource)`
+* `GetActorPosition(Actor akSource)`
 
 Returns an array which contains actor coordinates 0 = X, 1 = Y and 2 = Z
 
-`GetOffsets(Actor akSource, Float afDistance = 100.0, float afOffset = 0.0)`
+* `GetOffsets(Actor akSource, Float afDistance = 100.0, float afOffset = 0.0)`
 
 Returns an array which contains objectif distance 0 = Y Distance, 1 = X distance
 
-`IsSitting(Actor akActor)`
+* `IsSitting(Actor akActor)`
 
 Test if game considers that actor is sitting then check if he uses an appropriate furniture as game make no difference between leaning against a pole or sitting, Return True
 
-`ListObjectRefInCell(Int aiFormtype, ObjectReference akObject = None, Cell acCell = none)`
+* `ListObjectRefInCell(Int aiFormtype, ObjectReference akObject = None, Cell acCell = none)`
 
 return an array from a cell, Uses akObject's parent cell or acCell if a cell is specified and akObject is empty
 
-`Min(Float afA, float afB)`
+* `Min(Float afA, float afB)`
 
 Returns the lowest value between afA & afB
 
-`Max(Float afA, float afB)`
+* `Max(Float afA, float afB)`
 
 Returns the highest value between afA & afB
 
@@ -47,31 +48,31 @@ Returns the highest value between afA & afB
 _QoL function to manipulate diverse kind of array_
 _Add `import _SMF_ArrayUtils` at the start of you script (after properties)_
 
-`ArrayAddForm(Form[] akMyArray, Form akMyForm)`
+* `ArrayAddForm(Form[] akMyArray, Form akMyForm)`
 
 Adds a form to the first available element in the array.
 
-`ArrayRemoveForm(Form[] akMyArray, Form akMyForm, bool abSort = false)`
+* `ArrayRemoveForm(Form[] akMyArray, Form akMyForm, bool abSort = false)`
 
 Removes a form from the array, if found. Sorts the array using ArraySortForm() if abSort is true.
 
-`ArraySortForm(Form[] akMyArray, int akI = 0)`
+* `ArraySortForm(Form[] akMyArray, int akI = 0)`
 
 Removes blank elements by shifting all elements down.
 
-`ArrayClearForm(Form[] akMyArray)`
+* `ArrayClearForm(Form[] akMyArray)`
 
 Deletes the contents of this array.
 
-`ArrayTotalCountForm(Form[] akMyArray)`
+* `ArrayTotalCountForm(Form[] akMyArray)`
 
 Counts the number of indices in this array that do not have a "none" type.
 
-`ArrayHasForm(Form[] akMyArray, Form akMyForm)`
+* `ArrayHasForm(Form[] akMyArray, Form akMyForm)`
 
 Attempts to find the given form in the given array, and returns the index of the form if found.
 
-`ArrayCountForm(Form[] akMyArray, Form akMyForm)`
+* `ArrayCountForm(Form[] akMyArray, Form akMyForm)`
 
 Attempts to count the number of times the given form appears in this array.
 
@@ -113,17 +114,17 @@ _QoL function to detect player location or weather condition. _
 _To spare ressource, it pick campfire / frostfall result if they are isntalled instead of doing detection by itself._
 _Add `import _SMF_LocationUtils.psc`
 
-`IsunderShelter()`
+* `IsunderShelter()`
 
 Detect if player is under a shelter, return true or false
 
-IsunderTent()
+* IsunderTent()
 
 Detect if player is under a campfire tent, return true or false
 
 
 All location test compare location keyword with keyword array (faster than form) build at SMF initialisation
-`GetPlayerlocationType()`
+* `GetPlayerlocationType()`
 
 Return a int who matches location category (check script for value)
 
